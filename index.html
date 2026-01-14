@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>着付け教室 凛 - 日本の伝統を、日常に。</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Sans+Serif+JP:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Serif JP', serif;
+        }
+        .bg-washu {
+            background-color: #fdfaf5;
+        }
+        .text-accent {
+            color: #8b2c2c; /* 茜色 */
+        }
+        .bg-accent {
+            background-color: #8b2c2c;
+        }
+        .hero-gradient {
+            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1578401340474-12961e6992d9?auto=format&fit=crop&q=80&w=1600') center/cover;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="bg-washu text-gray-800">
+
+    <!-- ナビゲーション -->
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-sm shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="text-2xl font-bold tracking-widest text-accent">凛 -RIN-</span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#about" class="hover:text-accent transition-colors">教室について</a>
+                        <a href="#courses" class="hover:text-accent transition-colors">コース案内</a>
+                        <a href="#gallery" class="hover:text-accent transition-colors">ギャラリー</a>
+                        <a href="#contact" class="bg-accent text-white px-6 py-2 rounded-full hover:opacity-90 transition-opacity">お問い合わせ</a>
+                    </div>
+                </div>
+                <!-- モバイルメニュー用（簡易版） -->
+                <div class="md:hidden">
+                    <button class="text-gray-600 focus:outline-none" id="mobile-menu-button">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m12 6H4" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ヒーローセクション -->
+    <header class="hero-gradient h-screen flex items-center justify-center text-white text-center px-4">
+        <div class="max-w-3xl">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-relaxed tracking-widest">日本の伝統を、<br>もっと身近に。</h1>
+            <p class="text-lg md:text-xl mb-10 opacity-90 font-light">初心者からプロを目指す方まで、<br>一人ひとりに合わせた丁寧なマンツーマンレッスン。</p>
+            <a href="#courses" class="border-2 border-white px-10 py-3 rounded-full hover:bg-white hover:text-gray-900 transition-all duration-300">コースを見る</a>
+        </div>
+    </header>
+
+    <!-- コンセプト -->
+    <section id="about" class="py-20 px-4 max-w-7xl mx-auto">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <img src="https://images.unsplash.com/photo-1528164344705-47542687000d?auto=format&fit=crop&q=80&w=800" alt="着物のアップ" class="rounded-lg shadow-xl" onerror="this.src='https://via.placeholder.com/800x600?text=Kimono+Detail'">
+            </div>
+            <div class="space-y-6">
+                <h2 class="text-3xl font-bold text-accent border-l-4 border-accent pl-4">凛とした立ち振る舞いを</h2>
+                <p class="leading-loose text-gray-700">
+                    「着物を自分で着られるようになりたい」「特別な日だけでなく、日常でも楽しみたい」<br>
+                    そんな想いに寄り添う教室です。着付けの技術だけでなく、和の所作や文化についても学んでいただけます。
+                </p>
+                <ul class="space-y-3 text-sm">
+                    <li class="flex items-center"><span class="w-2 h-2 bg-accent rounded-full mr-3"></span> 手ぶらで通えるレンタル制度</li>
+                    <li class="flex items-center"><span class="w-2 h-2 bg-accent rounded-full mr-3"></span> 振替自由な予約システム</li>
+                    <li class="flex items-center"><span class="w-2 h-2 bg-accent rounded-full mr-3"></span> 資格取得サポート充実</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- コース案内 -->
+    <section id="courses" class="bg-stone-100 py-24 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Course Guide</h2>
+                <p class="text-gray-500">コース案内</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- コース1 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-md card-hover">
+                    <div class="h-48 bg-gray-200">
+                        <img src="https://images.unsplash.com/photo-1596464716127-f2a82984de30?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover" alt="初心者コース">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-xl font-bold mb-4">初心者入門コース</h3>
+                        <p class="text-gray-600 mb-6 text-sm">まずは自分で着られるようになりたい方向け。全12回で基本をマスターします。</p>
+                        <div class="text-accent font-bold text-lg mb-4">¥3,000 / 1回</div>
+                        <button class="w-full py-2 border border-accent text-accent rounded hover:bg-accent hover:text-white transition-colors">詳細を見る</button>
+                    </div>
+                </div>
+                <!-- コース2 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-md card-hover border-t-4 border-accent">
+                    <div class="h-48 bg-gray-200">
+                        <img src="https://images.unsplash.com/photo-1523730205978-59fd1b2965e3?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover" alt="カジュアルコース">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-xl font-bold mb-4">カジュアルお出かけコース</h3>
+                        <p class="text-gray-600 mb-6 text-sm">名古屋帯や浴衣など、普段のお出かけをより華やかに。コーディネートも学びます。</p>
+                        <div class="text-accent font-bold text-lg mb-4">¥4,000 / 1回</div>
+                        <button class="w-full py-2 border border-accent text-accent rounded hover:bg-accent hover:text-white transition-colors">詳細を見る</button>
+                    </div>
+                </div>
+                <!-- コース3 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-md card-hover">
+                    <div class="h-48 bg-gray-200">
+                        <img src="https://images.unsplash.com/photo-1542332213-31f87348057f?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover" alt="プロコース">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-xl font-bold mb-4">他装・プロ養成コース</h3>
+                        <p class="text-gray-600 mb-6 text-sm">着付け師として活躍したい方へ。人に着せる技術と、マナーを徹底指導します。</p>
+                        <div class="text-accent font-bold text-lg mb-4">¥6,000 / 1回</div>
+                        <button class="w-full py-2 border border-accent text-accent rounded hover:bg-accent hover:text-white transition-colors">詳細を見る</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 問い合わせフォーム -->
+    <section id="contact" class="py-24 px-4 bg-white">
+        <div class="max-w-3xl mx-auto shadow-2xl rounded-3xl p-8 md:p-12 border border-gray-100">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold mb-4">Contact</h2>
+                <p class="text-gray-500">無料体験のお申し込み・ご質問</p>
+            </div>
+
+            <form id="contactForm" class="space-y-6">
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">お名前</label>
+                        <input type="text" required class="w-full px-4 py-3 rounded-lg bg-stone-50 border border-gray-200 focus:border-accent focus:ring-2 focus:ring-accent/20 outline-none transition-all">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">メールアドレス</label>
+                        <input type="email" required class="w-full px-4 py-3 rounded-lg bg-stone-50 border border-gray-200 focus:border-accent focus:ring-2 focus:ring-accent/20 outline-none transition-all">
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-1">お問い合わせ内容</label>
+                    <textarea rows="4" required class="w-full px-4 py-3 rounded-lg bg-stone-50 border border-gray-200 focus:border-accent focus:ring-2 focus:ring-accent/20 outline-none transition-all"></textarea>
+                </div>
+                <button type="submit" class="w-full py-4 bg-accent text-white font-bold rounded-lg hover:opacity-90 transition-opacity shadow-lg shadow-accent/20">
+                    メッセージを送信する
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- 完了メッセージ用モーダル -->
+    <div id="successModal" class="fixed inset-0 z-[100] hidden bg-black/60 flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl p-8 max-w-sm w-full text-center">
+            <div class="w-16 h-16 bg-green-100 text-green-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                </svg>
+            </div>
+            <h3 class="text-xl font-bold mb-2">送信完了いたしました</h3>
+            <p class="text-gray-600 mb-6">2営業日以内に担当よりご連絡いたします。しばらくお待ちください。</p>
+            <button id="closeModal" class="w-full py-2 bg-accent text-white rounded-lg">閉じる</button>
+        </div>
+    </div>
+
+    <!-- フッター -->
+    <footer class="bg-stone-900 text-stone-400 py-12 px-4">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center">
+            <div class="mb-8 md:mb-0">
+                <span class="text-2xl font-bold text-white tracking-widest">凛 -RIN-</span>
+                <p class="mt-2 text-sm">〒640-0000 和歌山県和歌山市某所</p>
+                <p class="text-sm">TEL: 000-0000-0000</p>
+            </div>
+            <div class="flex space-x-6 text-sm">
+                <a href="#" class="hover:text-white">プライバシーポリシー</a>
+                <a href="#" class="hover:text-white">利用規約</a>
+            </div>
+        </div>
+        <div class="text-center mt-12 pt-8 border-t border-stone-800 text-xs">
+            &copy; 2026 Rin Kimono Academy. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script>
+        // フォーム送信のシミュレーション
+        const form = document.getElementById('contactForm');
+        const modal = document.getElementById('successModal');
+        const closeBtn = document.getElementById('closeModal');
+
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            // 送信処理の代わりにモーダルを表示
+            modal.classList.remove('hidden');
+            form.reset();
+        });
+
+        closeBtn.addEventListener('click', () => {
+            modal.classList.add('hidden');
+        });
+
+        // スムーススクロール
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    window.scrollTo({
+                        top: target.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
